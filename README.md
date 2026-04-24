@@ -4,7 +4,6 @@ This repository houses the specialized AI microservices and pipelines driving th
 
 ## 📂 Project Layout
 ```
-ai_engine/
 ├── ats_engine/      # Resume parsing, skill extraction, and candidate scoring AI
 ├── data/            # Mock data, models, and reference datasets
 ├── interview_ai/    # Generative AI models for technical & behavioral interviewing
